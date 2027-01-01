@@ -3,6 +3,7 @@
 body {
     background-image: url(imagens/windows7betinha.jpg);
     background-size: cover;
+    height: 97vh;
     margin: 0;
 }
 
@@ -10,9 +11,16 @@ div#barradetarefas {
     background-color: white;
     min-width: 1496px;
     height: 35px;
-    background-position: bottom bottom;
+}
+
+div#barradetarefas:hover {
+    transition-duration: 0.5s;
+    background-color: rgb(206, 206, 206);
+    width:  500px;
+    height: 300px;
 }
 
 img {
     width: 35px;
 }
+
