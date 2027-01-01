@@ -6,7 +6,7 @@ body {
     margin: 0;
 }
 
-div.barradetarefas {
+div#barradetarefas {
     background-color: white;
     min-width: 1496px;
     height: 35px;
