@@ -1,12 +1,13 @@
-document.addEventListener('keydown', (evento) => {
+document.addEventListener('keydown', (e) => {
  
-  if (evento.altKey && evento.key.toLowerCase() === 'c') {
-    evento.preventDefault();
-
-
-    const botaoIniciar = document.querySelector('#barradetarefas a');
-    if (botaoIniciar) {
-      botaoIniciar.click();
-    }
+  if (e.altKey && e.key.toLowerCase() === 'c') {
+    e.preventDefault();
+    const searchLink = document.querySelector('#barradetarefas a');
+    if (searchLink) searchLink.click();
   }
-});  
+
+  if (e.altKey && e.key.toLowerCase() === 'r') {
+    e.preventDefault();
+    window.location.href = 'index.html';
+  }
+});

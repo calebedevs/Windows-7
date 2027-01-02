@@ -1,19 +1,45 @@
 @charset "UTF-8";
 
-main div#search1 {
-    background-color: rgb(206, 206, 206);
-    width: 500px;
-    height: 500px;
+body {
+    background-image: url(imagens/551f1bcef2db1ff6eb76f27990e84233.jpg);
+    background-size: cover;
+    height: 97vh;
 }
 
 main div#search2 {
     background-color: gray;
     width: 500px;
     height: 35px;
-    border-radius: 0px 0px 20px 20px;
-
+    border-radius: 20px;
+    transition: all 0.5s ease;
+    overflow: hidden;
+    box-sizing: border-box;
+    padding: 20px;
 }
 
-main div#search3 {
-    background-color: rgb(183, 183, 183); 
+main div#search2:hover {
+    background-color: white;
+    width: 500px;
+    height: 500px;
+}   
+
+main div#chrome:hover {
+    border-radius: 10px;
+}
+
+main div#search2 #chrome {
+    background-image: url(imagens/googlechrome.jpg);
+    background-size: cover;
+    background-position: center;
+    height: 50px;
+    width: 50px;
+    opacity: 0;
+    visibility: hidden;
+    transition: opacity 0.3s ease, visibility 0.3s ease;
+}
+
+main div#search2:hover #chrome {
+    opacity: 1;
+    visibility: visible;
+    transition-delay: 0.2s;
 }
